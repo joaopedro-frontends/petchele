@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Chele - Pet Shop na Tijuca</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .bg-pattern {
+            background-color: #ffffff;
+            background-image: radial-gradient(#ff7a00 0.5px, #ffffff 0.5px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="text-slate-800 bg-slate-50/50">
+
+    <header class="sticky top-0 z-50 bg-white shadow-sm border-b border-orange-100">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="#" class="flex items-center group">
+                <img src="petchelelogo.jpg" alt="Pet Chele Logo" class="h-12 md:h-14 w-auto object-contain transition-transform group-hover:scale-102">
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 font-semibold text-slate-600">
+                <a href="#servicos" class="hover:text-orange-500 transition-colors">Serviços</a>
+                <a href="#sobre" class="hover:text-orange-500 transition-colors">Quem Somos</a>
+                <a href="#depoimentos" class="hover:text-orange-500 transition-colors">Clientes Felizes</a>
+                <a href="#contato" class="hover:text-orange-500 transition-colors">Contato</a>
+            </nav>
+
+            <a href="https://wa.me/5521982430620?text=Ol%C3%A1%21+Gostaria+de+agendar+um+servi%C3%A7o+na+Pet+Chele." target="_blank" 
+               class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-5 py-2.5 rounded-full shadow-lg shadow-emerald-500/20 flex items-center gap-2 transform hover:-translate-y-0.5 transition-all text-sm md:text-base">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Agendar Banho</span>
+            </a>
+        </div>
+    </header>
+
+    <section class="relative overflow-hidden bg-gradient-to-b from-orange-50 to-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <div class="absolute inset-0 opacity-40 bg-pattern pointer-events-none"></div>
+        
+        <div class="max-w-6xl mx-auto px-4 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-orange-100 text-orange-600 font-bold px-4 py-1.5 rounded-full text-xs md:text-sm uppercase tracking-wider block mx-auto lg:mx-0 w-fit">
+                        <i class="fa-solid fa-location-dot"></i> O Pet Shop mais amado da Tijuca
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
+                        Onde cada rabinho balança de <span class="text-orange-500 relative inline-block">Alegria!<svg class="absolute left-0 bottom-0 w-full h-3 text-orange-200 -z-10" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,5 Q50,10 100,5 L100,10 L0,10 Z" fill="currentColor"/></svg></span>
+                    </h1>
+                    
+                    <p class="text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 font-medium">
+                        Na Pet Chele, combinamos o mais alto padrão de atendimento com carinho de verdade. Da estética ao cuidado clínico, seu melhor amigo está em casa!
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#servicos" class="w-full sm:w-auto bg-orange-500 hover:bg-orange-600 text-white font-bold text-center px-8 py-4 rounded-2xl shadow-xl shadow-orange-500/30 transform hover:-translate-y-1 transition-all text-lg flex items-center justify-center gap-3">
+                            Ver Variedade de Serviços
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-orange-100 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl font-extrabold text-slate-900">100%</p>
+                            <p class="text-xs text-slate-500 font-semibold uppercase">Amor & Dedicação</p>
+                        </div>
+                        <div class="border-x border-slate-200 px-2">
+                            <p class="text-2xl font-extrabold text-slate-900">4.6 <i class="fa-solid fa-star text-amber-400 text-xl"></i></p>
+                            <p class="text-xs text-slate-500 font-semibold uppercase">Avaliação Google</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-slate-900">Tijuca</p>
+                            <p class="text-xs text-slate-500 font-semibold uppercase">Fácil Acesso</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-[2rem] bg-orange-500 overflow-hidden shadow-2xl shadow-orange-500/20 transform rotate-3 hover:rotate-0 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-cover bg-center flex flex-col justify-end p-6 text-white bg-[url('https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&q=80&w=600')]">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                            <div class="relative z-10 bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20">
+                                <p class="font-bold text-lg flex items-center gap-2"><i class="fa-solid fa-heart text-red-400"></i> Estética & Carinho</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-orange-500 font-extrabold text-sm uppercase tracking-wider bg-orange-50 px-4 py-1.5 rounded-full">Tudo o que seu pet precisa</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900">Nossa Incrível Variedade de Serviços</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 hover:border-orange-200 hover:bg-orange-50/20 transition-all group hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-2xl shadow-lg shadow-orange-500/20 mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-soap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Banho e Tosa Estilizada</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">Utilizamos produtos hipoalergênicos de marcas premium. Tosa higiênica, na máquina ou na tesoura realizada por profissionais experientes.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 hover:border-orange-200 hover:bg-orange-50/20 transition-all group hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-2xl shadow-lg shadow-orange-500/20 mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Atendimento Veterinário</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">Consultas de rotina, exames preventivos e acompanhamento clínico detalhado para manter as vacinas e a saúde do seu pet em dia.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 hover:border-orange-200 hover:bg-orange-50/20 transition-all group hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-2xl shadow-lg shadow-orange-500/20 mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-prescription-bottle-medical"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Farmácia Veterinária Integrada</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">Amplo estoque de medicamentos, antipulgas, vermífugos e rações medicamentosas com a facilidade de comprar logo após a consulta.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 hover:border-orange-200 hover:bg-orange-50/20 transition-all group hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-2xl shadow-lg shadow-orange-500/20 mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-house-chimney-window"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Daycare & Recreação</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">Gasto de energia, socialização e atividades enriquecedoras planejadas para que o seu cãozinho não fique sozinho em casa.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 hover:border-orange-200 hover:bg-orange-50/20 transition-all group hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-orange-500 text-white rounded-2xl flex items-center justify-center text-2xl shadow-lg shadow-orange-500/20 mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Acessórios & Boutique</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">A maior variedade da Tijuca em caminhas, coleiras reguláveis, brinquedos interativos inteligentes e petiscos selecionados saudáveis.</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-500 to-orange-600 text-white rounded-3xl p-8 flex flex-col justify-between shadow-xl shadow-orange-500/20 relative overflow-hidden group">
+                    <div class="space-y-4">
+                        <h3 class="text-2xl font-black leading-tight">Procura algo específico?</h3>
+                        <p class="text-orange-50 opacity-90 text-sm">Nossa equipe está pronta para te atender e encontrar a melhor solução para o seu bichinho!</p>
+                    </div>
+                    <a href="https://wa.me/5521982430620" target="_blank" class="mt-6 bg-white hover:bg-orange-50 text-orange-600 font-extrabold text-center py-3.5 rounded-2xl transition-colors shadow-md flex items-center justify-center gap-2 text-sm">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Falar Conosco Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-20 bg-slate-50 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative flex justify-center order-2 lg:order-1">
+                    <div class="w-80 h-80 md:w-96 md:h-96 rounded-3xl bg-orange-100 overflow-hidden border-4 border-white shadow-xl bg-[url('https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=600')] bg-cover bg-center"></div>
+                </div>
+                <div class="space-y-6 order-1 lg:order-2">
+                    <span class="text-orange-500 font-extrabold text-sm uppercase tracking-wider bg-orange-100/60 px-4 py-1.5 rounded-full">Sobre a Pet Chele</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight">Mais que um Pet Shop, uma Família para o seu amigo</h2>
+                    <p class="text-slate-600 leading-relaxed font-medium">Fundada com o propósito de transformar a experiência de cuidado animal na Tijuca, a Pet Chele nasceu do amor incondicional pelos pets. Sabemos que eles não são apenas animais de estimação, são membros fundamentais da família.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                <span class="text-orange-500 font-extrabold text-sm uppercase tracking-wider bg-orange-50 px-4 py-1.5 rounded-full">Histórias Reais</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900">O que os Pais de Pets dizem sobre nós</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 flex flex-col justify-between relative">
+                    <p class="text-slate-600 text-sm leading-relaxed italic">"O melhor banho e tosa da Tijuca! O meu Floquinho ficava muito estressado em outros lugares, mas na Pet Chele ele entra abanando o rabo e volta super cheiroso."</p>
+                    <div class="pt-6 border-t border-slate-200 mt-6 font-bold text-sm">Mariana Almeida</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 flex flex-col justify-between relative">
+                    <p class="text-slate-600 text-sm leading-relaxed italic">"A variedade de serviços salvou a minha rotina. Passo na farmácia interna deles, compro a ração premium e ainda deixo ele no daycare quando preciso."</p>
+                    <div class="pt-6 border-t border-slate-200 mt-6 font-bold text-sm">Ricardo Costa</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 flex flex-col justify-between relative">
+                    <p class="text-slate-600 text-sm leading-relaxed italic">"Sou muito exigente com os cuidados da minha gatinha. O atendimento veterinário da Pet Chele é super transparente, seguro e carinhoso com os felinos."</p>
+                    <div class="pt-6 border-t border-slate-200 mt-6 font-bold text-sm">Juliana Silva</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-16 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-orange-400 font-extrabold text-sm uppercase tracking-wider bg-white/10 px-4 py-1.5 rounded-full">Venha nos Visitar</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold">Estamos pertinho de você na Tijuca!</h2>
+                    
+                    <div class="space-y-4 font-medium text-slate-300 text-sm">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-orange-400 text-lg mt-0.5"></i>
+                            <div>
+                                <p class="font-bold text-white text-base">Endereço:</p>
+                                <p>Rua Conde de Bonfim, 877 - Tijuca, Rio de Janeiro - RJ, 20530-000</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone text-orange-400 text-lg mt-0.5"></i>
+                            <div>
+                                <p class="font-bold text-white text-base">Telefone / WhatsApp:</p>
+                                <p>(21) 98243-0620</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-clock text-orange-400 text-lg mt-0.5"></i>
+                            <div>
+                                <p class="font-bold text-white text-base">Horário de Funcionamento:</p>
+                                <ul class="space-y-1 text-slate-400 mt-1">
+                                    <li><span class="text-slate-300 font-semibold">Segunda a Sexta:</span> 09:00 – 18:00</li>
+                                    <li><span class="text-slate-300 font-semibold">Sábado:</span> 09:00 – 17:00</li>
+                                    <li><span class="text-slate-300 font-semibold">Domingo:</span> Fechado</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Selo Avaliação do Google -->
+                    <div class="pt-4 border-t border-slate-800 flex items-center gap-3">
+                        <div class="bg-white p-2 rounded-xl">
+                            <svg class="w-6 h-6 text-slate-900" viewBox="0 0 24 24">
+                                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+                                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-400">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <span class="text-white font-bold ml-1">4.6</span>
+                            </div>
+                            <p class="text-xs text-slate-400">Classificação com base em 108 avaliações no Google</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 w-full h-[350px] lg:h-[450px] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-slate-800 relative bg-slate-800">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.1205315488106!2d-43.23596762378942!3d-22.927329538356897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997e6f3b06bc91%3A0xf658b16e45446f25!2sRua%20Conde%20de%20Bonfim%2C%20877%20-%20Tijuca%2C%20Rio%20de%20Janeiro%20-%20RJ!5e0!3m2!1spt-BR!2sbr!4v1710000000000!5m2!1spt-BR!2sbr" 
+                        class="absolute inset-0 w-full h-full border-0" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-slate-950 text-slate-500 py-4 text-xs font-semibold border-b border-slate-900">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+            <p>Precisa de ajuda externa para chegar? Estamos localizados a cerca de 20-22 minutos das principais vias de acesso.</p>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-500 py-8 text-xs font-semibold text-center sm:text-left">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>© 2026 Pet Chele. Todos os direitos reservados. Desenvolvido com 🧡 na Tijuca.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
